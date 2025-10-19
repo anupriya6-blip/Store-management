@@ -1,0 +1,13 @@
+import java.util.Scanner;
+
+public class BeveragesRunner{
+  public static void main(String[] args){
+    Beverages priya = new Beverages("Small",3.99);
+    System.out.println("Beverages info:" + "\n" + priya);
+    Coffee k = new Coffee("Medium",5.99,false);
+    System.out.println("\nCoffee info:" +"\n" + k);
+    Boba karis = new Boba("Large", 7.50,true);
+    System.out.println("\nBoba info:" + "\n" +karis);
+    
+  }
+}

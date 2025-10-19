@@ -1,0 +1,24 @@
+    //Represents a cookie class
+// coffee is also a type of beverges//
+
+
+public class Coffee extends Beverages{
+  private boolean hasIce;
+  public Coffee(){
+    hasIce = true;
+    
+  }
+  public Coffee(String size,double price, boolean hasIce) {
+    super(size,price);
+    this.hasIce = hasIce;
+  }
+  public boolean getHasIce(){
+    return hasIce;
+  }
+  public void setHasIce(boolean newHasIce){
+    hasIce = newHasIce;
+  }
+  public String toString(){
+    return super.toString() + "\nHas Ice?:" + this.hasIce;
+  }
+}
